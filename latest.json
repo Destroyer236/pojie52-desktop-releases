@@ -1,30 +1,30 @@
 {
   "name": "吾爱破解 · 桌面版",
-  "version": "1.0.16",
-  "tag": "v1.0.16",
+  "version": "1.0.17",
+  "tag": "v1.0.17",
   "published_at": "2026-12-25",
   "repo": "https://github.com/Destroyer236/pojie52-desktop-releases",
   "notes": [
-    "灌水嫌疑榜改为站点首页口径：按自然日（当天 0 点至今）统计发帖数，解析站点首页「灌水嫌疑榜」数据块，不再使用滚动 24 小时的排行"
+    "修复翻页后每页第一条评论被误判为楼主的问题：楼层号改从 postnum 锚点读取真实楼层（楼主/沙发/N#），只有第 1 页第 1 楼才显示楼主和互动栏"
   ],
   "downloads": {
-    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.16-win64-setup.exe",
+    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.17-win64-setup.exe",
     "portable": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/pojie52-desktop-upx.exe"
   },
   "files": [
     {
-      "name": "PoJie52-Desktop-1.0.16-win64-setup.exe",
+      "name": "PoJie52-Desktop-1.0.17-win64-setup.exe",
       "kind": "setup",
-      "bytes": 5256890,
-      "sha256": "1CB4B2BB65324E2EC387218C24D1BD955CF7F55E07F4D183915FE5A2145AB790",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.16/PoJie52-Desktop-1.0.16-win64-setup.exe"
+      "bytes": 5256408,
+      "sha256": "F06F600C09A933D3A8D3570A2065202E0DA19E654E50ED55D03E0C1CF1907E8B",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.17/PoJie52-Desktop-1.0.17-win64-setup.exe"
     },
     {
       "name": "pojie52-desktop-upx.exe",
       "kind": "portable",
-      "bytes": 3190784,
-      "sha256": "C23C8EF6BBA36F2B4FF9F7F26B850F49AFDA4E7C2C5241FD7B082F06B94CBD27",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.16/pojie52-desktop-upx.exe"
+      "bytes": 3191296,
+      "sha256": "B81B48DEB35A958A70F06922DA5819E0BB7126A3674AA4A25E05ED1F65A7F2C6",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.17/pojie52-desktop-upx.exe"
     }
   ]
 }
