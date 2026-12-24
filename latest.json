@@ -18,15 +18,15 @@
     {
       "name": "PoJie52-Desktop-1.0.1-win64-setup.exe",
       "kind": "setup",
-      "bytes": 5567825,
-      "sha256": "3B401C150D2E145EDCF4FED860A39692F59D92229AD5A799EFD7D1EE5853163D",
+      "bytes": 5567554,
+      "sha256": "E9E956CE3CB8D2CB1E2DBCF89405ABB3917E93064FE106887FEAAE9C1CC9A3C6",
       "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.1/PoJie52-Desktop-1.0.1-win64-setup.exe"
     },
     {
       "name": "pojie52-desktop-upx.exe",
       "kind": "portable",
-      "bytes": 3361280,
-      "sha256": "F1B96604161FA5639CA2C978DEA134D399ABDAD85F0788E81C97CFFAD65E1C14",
+      "bytes": 3357696,
+      "sha256": "CBA75CECED10E84ED198B329174E8FF49A17CC7E55223C68DDA106D30E2ABB61",
       "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.1/pojie52-desktop-upx.exe"
     }
   ]
