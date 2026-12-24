@@ -1,0 +1,32 @@
+{
+  "name": "吾爱破解 · 桌面版",
+  "version": "1.0.0",
+  "tag": "v1.0.0",
+  "published_at": "2026-12-24",
+  "repo": "https://github.com/Destroyer236/pojie52-desktop-releases",
+  "notes": [
+    "Windows 桌面端首发版本，基于 Go + WebView2 + Material 3 Expressive",
+    "支持帖子浏览、图片查看、链接识别、附件下载、签到、消息与个人中心",
+    "内置人机校验弹窗，登录与浏览更稳定"
+  ],
+  "downloads": {
+    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.0-win64-setup.exe",
+    "portable": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/pojie52-desktop-upx.exe"
+  },
+  "files": [
+    {
+      "name": "PoJie52-Desktop-1.0.0-win64-setup.exe",
+      "kind": "setup",
+      "bytes": 5539157,
+      "sha256": "0E433F5679775F894260CBA82E55EBF9828B190F3FCB455DE6AC3A27DDCDBCA1",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.0/PoJie52-Desktop-1.0.0-win64-setup.exe"
+    },
+    {
+      "name": "pojie52-desktop-upx.exe",
+      "kind": "portable",
+      "bytes": 3333632,
+      "sha256": "1412BB750A5E147F20CB19A296CB5C0973A27EC5EB19B7F2189FBCE16AEA4F71",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.0/pojie52-desktop-upx.exe"
+    }
+  ]
+}
