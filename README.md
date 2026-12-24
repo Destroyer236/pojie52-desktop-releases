@@ -4,8 +4,8 @@
 
 ## 下载
 
-- 最新版本：`v1.0.0`
-- 安装包：`releases/PoJie52-Desktop-1.0.0-win64-setup.exe`
+- 最新版本：`v1.0.1`
+- 安装包：`releases/PoJie52-Desktop-1.0.1-win64-setup.exe`
 - 单文件版：`releases/pojie52-desktop-upx.exe`
 - 更新清单：`latest.json`
 
@@ -13,4 +13,9 @@
 
 | 版本 | 日期 | 说明 |
 | --- | --- | --- |
+| v1.0.1 | 2026-12-24 | 内置软件自更新：检查 GitHub Release、镜像测速、下载、静默安装并重启 |
 | v1.0.0 | 2026-12-24 | Windows 桌面版首发：浏览、搜索、发帖回复、签到、消息、个人中心、人机校验 |
+
+## 自更新
+
+客户端「设置 → 更新」会自动读取本仓库最新 Release，比较版本号并支持一键更新；更新检查优先访问 GitHub API，失败时回退到本仓库 `latest.json`。
