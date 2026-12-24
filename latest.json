@@ -1,30 +1,30 @@
 {
   "name": "吾爱破解 · 桌面版",
-  "version": "1.0.14",
-  "tag": "v1.0.14",
+  "version": "1.0.15",
+  "tag": "v1.0.15",
   "published_at": "2026-12-25",
   "repo": "https://github.com/Destroyer236/pojie52-desktop-releases",
   "notes": [
-    "去掉首楼底部重复的「回复」按钮行：回复已经搬到帖子互动栏「收藏」前面，原位置不再保留"
+    "排行榜首项更名为「灌水嫌疑榜」，与站点首页同款榜单一致（数据源：misc.php?mod=ranklist&type=member&view=post&orderby=today）"
   ],
   "downloads": {
-    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.14-win64-setup.exe",
+    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.15-win64-setup.exe",
     "portable": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/pojie52-desktop-upx.exe"
   },
   "files": [
     {
-      "name": "PoJie52-Desktop-1.0.14-win64-setup.exe",
+      "name": "PoJie52-Desktop-1.0.15-win64-setup.exe",
       "kind": "setup",
-      "bytes": 5255432,
-      "sha256": "B4E98260B055E7EC266FF10958FEFC21353780538863F044CED2DDF6B5CF2403",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.14/PoJie52-Desktop-1.0.14-win64-setup.exe"
+      "bytes": 5258557,
+      "sha256": "CB30D39D19B9D6D8A937D1E3C4BDB414FAC69ADBBDD7700B7363DEFB3CC5145F",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.15/PoJie52-Desktop-1.0.15-win64-setup.exe"
     },
     {
       "name": "pojie52-desktop-upx.exe",
       "kind": "portable",
       "bytes": 3189760,
-      "sha256": "526B518466837EDC185ABA82587D276825E1BB145546CF2959B8112F85C9EE35",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.14/pojie52-desktop-upx.exe"
+      "sha256": "335F6CB56266F25DB21953EB3F07F697C06D0168A440D5AF0D4DFF1692C89D75",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.15/pojie52-desktop-upx.exe"
     }
   ]
 }
