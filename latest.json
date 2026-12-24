@@ -1,30 +1,30 @@
 {
   "name": "吾爱破解 · 桌面版",
-  "version": "1.0.12",
-  "tag": "v1.0.12",
+  "version": "1.0.13",
+  "tag": "v1.0.13",
   "published_at": "2026-12-25",
   "repo": "https://github.com/Destroyer236/pojie52-desktop-releases",
   "notes": [
-    "帖子互动栏最前面增加小号「回复」按钮（放在收藏前面），与其它互动按钮同尺寸，不再是大号胶囊"
+    "互动栏最前面的「回复」改为楼层底部同款「↩ 回复」透明文字按钮（同样式搬下来），不再做成 chip，位置仍在收藏前面"
   ],
   "downloads": {
-    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.12-win64-setup.exe",
+    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.13-win64-setup.exe",
     "portable": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/pojie52-desktop-upx.exe"
   },
   "files": [
     {
-      "name": "PoJie52-Desktop-1.0.12-win64-setup.exe",
+      "name": "PoJie52-Desktop-1.0.13-win64-setup.exe",
       "kind": "setup",
-      "bytes": 5255490,
-      "sha256": "63000F27C9A13472674996E335DCF81400E0B10A275E06FCC3807B12C59255F7",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.12/PoJie52-Desktop-1.0.12-win64-setup.exe"
+      "bytes": 5257064,
+      "sha256": "6A0148BEBC74C66DBFB3031C090A2893BAF335BF0BFDDFBA4FB7F5128AC6C1C3",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.13/PoJie52-Desktop-1.0.13-win64-setup.exe"
     },
     {
       "name": "pojie52-desktop-upx.exe",
       "kind": "portable",
-      "bytes": 3189760,
-      "sha256": "1A6EC2978439DC647019377B73125D07B909C0494DD09F01165F7ABC43C8DC91",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.12/pojie52-desktop-upx.exe"
+      "bytes": 3190272,
+      "sha256": "9EFAE28447FD7B07B2C473D1A074B36E4CD793D8C0F40B6C454F680F2C53B026",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.13/pojie52-desktop-upx.exe"
     }
   ]
 }
