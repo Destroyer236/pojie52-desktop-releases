@@ -1,33 +1,32 @@
 {
   "name": "吾爱破解 · 桌面版",
-  "version": "1.0.1",
-  "tag": "v1.0.1",
+  "version": "1.0.2",
+  "tag": "v1.0.2",
   "published_at": "2026-12-24",
   "repo": "https://github.com/Destroyer236/pojie52-desktop-releases",
   "notes": [
-    "新增软件自更新：设置页「更新」可检查新版本、测速镜像、下载并静默安装",
-    "启动后自动检查更新，发现新版本会弹窗提示（同一版本只提示一次）",
-    "安装版静默更新会保留账号、Cookie 与设置，安装完成后自动清理旧安装包并启动新版本",
-    "更新检查支持 GitHub API 与 latest.json 双通道，下载内置 GitHub / gh-proxy / hk-gh-proxy / ghproxy.net 镜像"
+    "修复重启软件后明亮主题又变回暗色的问题：主题、强调色、签到提醒、已提示版本等偏好改存 %AppData%\\PoJie52\\prefs.json",
+    "修复「已是最新」时更新区同时出现两个「检查更新」按钮的问题",
+    "启动时先读回本地偏好再初始化主题，重启后保持上次选择的外观与提醒设置"
   ],
   "downloads": {
-    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.1-win64-setup.exe",
+    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.2-win64-setup.exe",
     "portable": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/pojie52-desktop-upx.exe"
   },
   "files": [
     {
-      "name": "PoJie52-Desktop-1.0.1-win64-setup.exe",
+      "name": "PoJie52-Desktop-1.0.2-win64-setup.exe",
       "kind": "setup",
-      "bytes": 5568794,
-      "sha256": "C3FDC898E4A965429B555AE93F790F746AE0D1A7FC2FE9578F88120AF3783660",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.1/PoJie52-Desktop-1.0.1-win64-setup.exe"
+      "bytes": 5569179,
+      "sha256": "279AEDA4EC72B5494800C77532D38E67159E478F9998C44A8E80B7032B8D50F0",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.2/PoJie52-Desktop-1.0.2-win64-setup.exe"
     },
     {
       "name": "pojie52-desktop-upx.exe",
       "kind": "portable",
-      "bytes": 3360256,
-      "sha256": "9A85B9E26B5F6AE4CFF5807A0E6381AD08DB2E7E0C1DC286F156856D0E215671",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.1/pojie52-desktop-upx.exe"
+      "bytes": 3362816,
+      "sha256": "2B8EB58A127FB7B46A197218ED48739E697D115CAC4EB38DF0715C9725A89EE1",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.2/pojie52-desktop-upx.exe"
     }
   ]
 }
