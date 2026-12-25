@@ -1,31 +1,31 @@
 {
   "name": "吾爱破解 · 桌面版",
-  "version": "1.0.20",
-  "tag": "v1.0.20",
+  "version": "1.0.21",
+  "tag": "v1.0.21",
   "published_at": "2026-12-25",
   "repo": "https://github.com/Destroyer236/pojie52-desktop-releases",
   "notes": [
-    "WZWS 安全验证改为无感模式：校验窗口全程隐藏、不抢焦点，不再弹出中间「安全验证」弹窗",
-    "后台自动完成 JS 挑战/点击校验并取回校验 Cookie，通过后自动重试原请求"
+    "防封号加固：WZWS 自动校验增加冷却（至少 15 秒一次）与上限（10 分钟内最多 4 次），超限自动暂停并提示",
+    "并发上游请求严格串行限速（默认 1.5 秒/次），避免瞬时突发请求"
   ],
   "downloads": {
-    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.20-win64-setup.exe",
+    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.21-win64-setup.exe",
     "portable": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/pojie52-desktop-upx.exe"
   },
   "files": [
     {
-      "name": "PoJie52-Desktop-1.0.20-win64-setup.exe",
+      "name": "PoJie52-Desktop-1.0.21-win64-setup.exe",
       "kind": "setup",
-      "bytes": 5260128,
-      "sha256": "59BFEFA5254135726B8311C136B94F1391D2E8D43C625854FD8D108F2FD7F6FF",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.20/PoJie52-Desktop-1.0.20-win64-setup.exe"
+      "bytes": 5259767,
+      "sha256": "D04DD3EAE9EA97578093D8B003E0C9D1D630EF979C75416C30C72ED1A21EEC50",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.21/PoJie52-Desktop-1.0.21-win64-setup.exe"
     },
     {
       "name": "pojie52-desktop-upx.exe",
       "kind": "portable",
-      "bytes": 3192832,
-      "sha256": "789F80B66A75B090671823E3E9FA4F19072ED6832FE15B1632C3F0F56ADF0348",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.20/pojie52-desktop-upx.exe"
+      "bytes": 3193344,
+      "sha256": "24AAE5C4912E064AB054B3C348CF555117B6E12CFF7A54812A117E7B03425C44",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.21/pojie52-desktop-upx.exe"
     }
   ]
 }
