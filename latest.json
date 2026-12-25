@@ -1,31 +1,31 @@
 {
   "name": "吾爱破解 · 桌面版",
-  "version": "1.0.27",
-  "tag": "v1.0.27",
-  "published_at": "2026-12-25",
+  "version": "1.0.28",
+  "tag": "v1.0.28",
+  "published_at": "2026-12-26",
   "repo": "https://github.com/Destroyer236/pojie52-desktop-releases",
   "notes": [
-    "撤销 v1.0.26 的 UI 细节打磨",
-    "代码与样式完全还原到 v1.0.25（仅版本号更新）"
+    "首页搜索框增加动效：悬停轻浮、聚焦放大并扫过柔光",
+    "放大镜与搜索按钮弹性跳动；输入内容后图标染主色（仅作用于首页搜索框）"
   ],
   "downloads": {
-    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.27-win64-setup.exe",
+    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.28-win64-setup.exe",
     "portable": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/pojie52-desktop-upx.exe"
   },
   "files": [
     {
-      "name": "PoJie52-Desktop-1.0.27-win64-setup.exe",
+      "name": "PoJie52-Desktop-1.0.28-win64-setup.exe",
       "kind": "setup",
-      "bytes": 5257987,
-      "sha256": "717F95A6F797C33C47C04B873CBC330A08D85AE044FFCB2B122E7E1506C544C6",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.27/PoJie52-Desktop-1.0.27-win64-setup.exe"
+      "bytes": 5259867,
+      "sha256": "1850E8B6CB0F6357F04DAAE915A6EA918D2FCA7AA5D7215C0857560056F6908E",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.28/PoJie52-Desktop-1.0.28-win64-setup.exe"
     },
     {
       "name": "pojie52-desktop-upx.exe",
       "kind": "portable",
-      "bytes": 3192320,
-      "sha256": "9D6681B455F63B63311EC8B3421A8613CAFF910B936D347AE9A31F4337BC8BEF",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.27/pojie52-desktop-upx.exe"
+      "bytes": 3194880,
+      "sha256": "EB15D0C1659D4014C950204FA928B0D7339955724B54A6B42D6F6AA26FEC0917",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.28/pojie52-desktop-upx.exe"
     }
   ]
 }
