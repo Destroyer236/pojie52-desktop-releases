@@ -1,31 +1,32 @@
 {
   "name": "吾爱破解 · 桌面版",
-  "version": "1.0.23",
-  "tag": "v1.0.23",
+  "version": "1.0.24",
+  "tag": "v1.0.24",
   "published_at": "2026-12-25",
   "repo": "https://github.com/Destroyer236/pojie52-desktop-releases",
   "notes": [
-    "代码与行为完全还原到 v1.0.20：移除 v1.0.21 的 WZWS 冷却/次数上限与并发限速锁改动",
-    "仅版本号更新到 v1.0.23，以便作为新 Release 发布"
+    "加载速度优化：启动时登录态与首页并行加载，骨架屏立即出现并收起启动遮罩",
+    "首页导读列表本地缓存（10 分钟），再次打开秒开并在后台静默刷新；15 秒内不重复请求",
+    "默认上游请求间隔由 1.5 秒调为 1.0 秒"
   ],
   "downloads": {
-    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.23-win64-setup.exe",
+    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.24-win64-setup.exe",
     "portable": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/pojie52-desktop-upx.exe"
   },
   "files": [
     {
-      "name": "PoJie52-Desktop-1.0.23-win64-setup.exe",
+      "name": "PoJie52-Desktop-1.0.24-win64-setup.exe",
       "kind": "setup",
-      "bytes": 5258077,
-      "sha256": "3D4A5F9F969D1EDAF180FFE978699BE8CDEDF643F38F2D687B899CA7D13F9B47",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.23/PoJie52-Desktop-1.0.23-win64-setup.exe"
+      "bytes": 5261360,
+      "sha256": "BE46BC4460AF07604BDAE10F7879610297A7BDE9BAF5BFC0FE199F4C0C3AB04B",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.24/PoJie52-Desktop-1.0.24-win64-setup.exe"
     },
     {
       "name": "pojie52-desktop-upx.exe",
       "kind": "portable",
-      "bytes": 3190272,
-      "sha256": "13D454A2B906610AAE296AF9738CFAD157975FA1959124FB2C0EF9E95046391E",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.23/pojie52-desktop-upx.exe"
+      "bytes": 3193344,
+      "sha256": "FEFB579E767CE7CF08A9C42F9E688A9989220CC783C7162C8EE39B42BE925E8A",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.24/pojie52-desktop-upx.exe"
     }
   ]
 }
