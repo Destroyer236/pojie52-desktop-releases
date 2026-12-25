@@ -1,31 +1,31 @@
 {
   "name": "吾爱破解 · 桌面版",
-  "version": "1.0.29",
-  "tag": "v1.0.29",
+  "version": "1.0.30",
+  "tag": "v1.0.30",
   "published_at": "2026-12-26",
   "repo": "https://github.com/Destroyer236/pojie52-desktop-releases",
   "notes": [
-    "用户主页/我的主题列表里的悬赏帖现在会标注「悬赏已解决」或进行中的悬赏金额",
-    "解析悬赏图标并后台懒查询悬赏状态，新增 /api/bounty/status（服务端缓存 10 分钟）"
+    "修复首页/导读列表的已解决悬赏帖没有「悬赏已解决」标记",
+    "导读页的已解决是标题后的纯文本 [已解决]，现在兼容版块列表 anchor 和纯文本两种结构"
   ],
   "downloads": {
-    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.29-win64-setup.exe",
+    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.30-win64-setup.exe",
     "portable": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/pojie52-desktop-upx.exe"
   },
   "files": [
     {
-      "name": "PoJie52-Desktop-1.0.29-win64-setup.exe",
+      "name": "PoJie52-Desktop-1.0.30-win64-setup.exe",
       "kind": "setup",
-      "bytes": 5261861,
-      "sha256": "8BFA7B4F07FA1A5D4AF026B2F3733470523B09C80F0305D1BEE92B5C052868CB",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.29/PoJie52-Desktop-1.0.29-win64-setup.exe"
+      "bytes": 5261673,
+      "sha256": "87D057C38BFE7B60B883A7D40BE2B83F0E62AE0E5BD31E204BC646F0A30151A9",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.30/PoJie52-Desktop-1.0.30-win64-setup.exe"
     },
     {
       "name": "pojie52-desktop-upx.exe",
       "kind": "portable",
-      "bytes": 3197440,
-      "sha256": "523C64419F096D84576CB31D0F1A8855D77CA67FD01116F414D893B889304F46",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.29/pojie52-desktop-upx.exe"
+      "bytes": 3195392,
+      "sha256": "F14B0516B61DC3D3C996047D39B7054B00379FDDC1141A038B329DCA78649FB9",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.30/pojie52-desktop-upx.exe"
     }
   ]
 }
