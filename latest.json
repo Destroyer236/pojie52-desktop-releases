@@ -1,31 +1,31 @@
 {
   "name": "吾爱破解 · 桌面版",
-  "version": "1.0.28",
-  "tag": "v1.0.28",
+  "version": "1.0.29",
+  "tag": "v1.0.29",
   "published_at": "2026-12-26",
   "repo": "https://github.com/Destroyer236/pojie52-desktop-releases",
   "notes": [
-    "首页搜索框增加动效：悬停轻浮、聚焦放大并扫过柔光",
-    "放大镜与搜索按钮弹性跳动；输入内容后图标染主色（仅作用于首页搜索框）"
+    "用户主页/我的主题列表里的悬赏帖现在会标注「悬赏已解决」或进行中的悬赏金额",
+    "解析悬赏图标并后台懒查询悬赏状态，新增 /api/bounty/status（服务端缓存 10 分钟）"
   ],
   "downloads": {
-    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.28-win64-setup.exe",
+    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.29-win64-setup.exe",
     "portable": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/pojie52-desktop-upx.exe"
   },
   "files": [
     {
-      "name": "PoJie52-Desktop-1.0.28-win64-setup.exe",
+      "name": "PoJie52-Desktop-1.0.29-win64-setup.exe",
       "kind": "setup",
-      "bytes": 5259867,
-      "sha256": "1850E8B6CB0F6357F04DAAE915A6EA918D2FCA7AA5D7215C0857560056F6908E",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.28/PoJie52-Desktop-1.0.28-win64-setup.exe"
+      "bytes": 5261861,
+      "sha256": "8BFA7B4F07FA1A5D4AF026B2F3733470523B09C80F0305D1BEE92B5C052868CB",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.29/PoJie52-Desktop-1.0.29-win64-setup.exe"
     },
     {
       "name": "pojie52-desktop-upx.exe",
       "kind": "portable",
-      "bytes": 3194880,
-      "sha256": "EB15D0C1659D4014C950204FA928B0D7339955724B54A6B42D6F6AA26FEC0917",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.28/pojie52-desktop-upx.exe"
+      "bytes": 3197440,
+      "sha256": "523C64419F096D84576CB31D0F1A8855D77CA67FD01116F414D893B889304F46",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.29/pojie52-desktop-upx.exe"
     }
   ]
 }
