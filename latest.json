@@ -1,31 +1,31 @@
 {
   "name": "吾爱破解 · 桌面版",
-  "version": "1.0.33",
-  "tag": "v1.0.33",
+  "version": "1.0.34",
+  "tag": "v1.0.34",
   "published_at": "2026-12-26",
   "repo": "https://github.com/Destroyer236/pojie52-desktop-releases",
   "notes": [
-    "移除 v1.0.32 的「极省内存模式」开关与相关逻辑",
-    "代码与样式完全还原到 v1.0.31（仅版本号更新）"
+    "内存优化：WebView2 启用官方低内存目标级别（MemoryUsageTargetLevel = LOW），常驻内存降低约 5–8 MB",
+    "窗口最小化时自动挂起 WebView2（隐藏 + TrySuspend），恢复窗口时自动 Resume，页面显示正常"
   ],
   "downloads": {
-    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.33-win64-setup.exe",
+    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.34-win64-setup.exe",
     "portable": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/pojie52-desktop-upx.exe"
   },
   "files": [
     {
-      "name": "PoJie52-Desktop-1.0.33-win64-setup.exe",
+      "name": "PoJie52-Desktop-1.0.34-win64-setup.exe",
       "kind": "setup",
-      "bytes": 5261936,
-      "sha256": "2850517AF26AC16ECADB710D3A879E941A9639F457FFF8130321ECFDD1B1544B",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.33/PoJie52-Desktop-1.0.33-win64-setup.exe"
+      "bytes": 5264413,
+      "sha256": "A177F2D985E9FEE8836C050386122A14B23A632B812D628B4E3486A0FB049502",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.34/PoJie52-Desktop-1.0.34-win64-setup.exe"
     },
     {
       "name": "pojie52-desktop-upx.exe",
       "kind": "portable",
-      "bytes": 3196928,
-      "sha256": "34CC65CCA957DA687E73A927B14FE4FEE4F14AF147CBE445E79A4196747D77A5",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.33/pojie52-desktop-upx.exe"
+      "bytes": 3200000,
+      "sha256": "A3B5E702A17B1DB60A553989371FDE3A80D76A453A71774FE45D6DC07F5A8A47",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.34/pojie52-desktop-upx.exe"
     }
   ]
 }
