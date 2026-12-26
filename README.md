@@ -4,8 +4,8 @@
 
 ## 下载
 
-- 最新版本：`v1.0.38`
-- 安装包：`releases/PoJie52-Desktop-1.0.38-win64-setup.exe`
+- 最新版本：`v1.0.39`
+- 安装包：`releases/PoJie52-Desktop-1.0.39-win64-setup.exe`
 - 单文件版：`releases/pojie52-desktop-upx.exe`
 - 更新清单：`latest.json`
 
