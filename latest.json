@@ -1,31 +1,32 @@
 {
   "name": "吾爱破解 · 桌面版",
-  "version": "1.0.37",
-  "tag": "v1.0.37",
+  "version": "1.0.38",
+  "tag": "v1.0.38",
   "published_at": "2026-12-26",
   "repo": "https://github.com/Destroyer236/pojie52-desktop-releases",
   "notes": [
-    "修复帖子详情页与列表卡片回复/查看数对不上的问题：详情页读到实时计数后同步覆盖列表卡片与首页导读缓存",
-    "包含 v1.0.36 的版块默认排序对齐网页、右键复制菜单修复"
+    "美化右键菜单：替换 WebView2 默认菜单为 Material 3 Expressive 风格自定义菜单",
+    "支持复制、复制链接、剪切、粘贴、全选、刷新页面",
+    "包含 v1.0.37 的详情页/列表计数同步修复"
   ],
   "downloads": {
-    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.37-win64-setup.exe",
+    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.38-win64-setup.exe",
     "portable": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/pojie52-desktop-upx.exe"
   },
   "files": [
     {
-      "name": "PoJie52-Desktop-1.0.37-win64-setup.exe",
+      "name": "PoJie52-Desktop-1.0.38-win64-setup.exe",
       "kind": "setup",
-      "bytes": 5265647,
-      "sha256": "566E8DDA4E50A46AB08671986C35E4DAFE9A6FC3C61D834536817FC53CE2E3B2",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.37/PoJie52-Desktop-1.0.37-win64-setup.exe"
+      "bytes": 5270856,
+      "sha256": "03BAB044A7A5CF22609B066D6D2DEB0129C90A4EDCD234E15CF866D8829ADD73",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.38/PoJie52-Desktop-1.0.38-win64-setup.exe"
     },
     {
       "name": "pojie52-desktop-upx.exe",
       "kind": "portable",
-      "bytes": 3200000,
-      "sha256": "81A28775595630B595FCE7F3CAC22B453818F91D2B534506C733CEB1F3D22716",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.37/pojie52-desktop-upx.exe"
+      "bytes": 3201024,
+      "sha256": "36C021511AF9D53DD0C40FC8BC4AAD1EC3779796AC91D3D105DF140EC0200A05",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.38/pojie52-desktop-upx.exe"
     }
   ]
 }
