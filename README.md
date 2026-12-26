@@ -4,8 +4,8 @@
 
 ## 下载
 
-- 最新版本：`v1.0.34`
-- 安装包：`releases/PoJie52-Desktop-1.0.34-win64-setup.exe`
+- 最新版本：`v1.0.35`
+- 安装包：`releases/PoJie52-Desktop-1.0.35-win64-setup.exe`
 - 单文件版：`releases/pojie52-desktop-upx.exe`
 - 更新清单：`latest.json`
 
@@ -50,6 +50,7 @@
 ## 自更新
 
 客户端「设置 → 更新」会自动读取本仓库最新 Release，比较版本号并支持一键更新；更新检查优先访问 GitHub API，失败时回退到本仓库 `latest.json`。
+
 
 
 
