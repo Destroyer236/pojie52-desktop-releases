@@ -1,32 +1,31 @@
 {
   "name": "吾爱破解 · 桌面版",
-  "version": "1.0.36",
-  "tag": "v1.0.36",
+  "version": "1.0.37",
+  "tag": "v1.0.37",
   "published_at": "2026-12-26",
   "repo": "https://github.com/Destroyer236/pojie52-desktop-releases",
   "notes": [
-    "版块主题列表默认排序改为与网页一致（按最后回复时间 lastpost），并补充「最新回复 / 最新发表」排序切换",
-    "修复回复/查看数据与网页对应主题不一致的问题（随默认排序对齐）",
-    "启用 WebView2 默认右键菜单，支持选中帖子文字后鼠标右键复制"
+    "修复帖子详情页与列表卡片回复/查看数对不上的问题：详情页读到实时计数后同步覆盖列表卡片与首页导读缓存",
+    "包含 v1.0.36 的版块默认排序对齐网页、右键复制菜单修复"
   ],
   "downloads": {
-    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.36-win64-setup.exe",
+    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.37-win64-setup.exe",
     "portable": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/pojie52-desktop-upx.exe"
   },
   "files": [
     {
-      "name": "PoJie52-Desktop-1.0.36-win64-setup.exe",
+      "name": "PoJie52-Desktop-1.0.37-win64-setup.exe",
       "kind": "setup",
-      "bytes": 5264874,
-      "sha256": "CCE4A8A8DA4AEB05922085F8F6D333FF797B0ADF739596FF07B5B76F772E98D5",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.36/PoJie52-Desktop-1.0.36-win64-setup.exe"
+      "bytes": 5265647,
+      "sha256": "566E8DDA4E50A46AB08671986C35E4DAFE9A6FC3C61D834536817FC53CE2E3B2",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.37/PoJie52-Desktop-1.0.37-win64-setup.exe"
     },
     {
       "name": "pojie52-desktop-upx.exe",
       "kind": "portable",
-      "bytes": 3198976,
-      "sha256": "B3530C37A7DB7CC81ED78B75BAC660B41296A4A6176707AF03D48849D8E9CFB5",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.36/pojie52-desktop-upx.exe"
+      "bytes": 3200000,
+      "sha256": "81A28775595630B595FCE7F3CAC22B453818F91D2B534506C733CEB1F3D22716",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.37/pojie52-desktop-upx.exe"
     }
   ]
 }
