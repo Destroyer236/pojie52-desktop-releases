@@ -1,32 +1,32 @@
 {
   "name": "吾爱破解 · 桌面版",
-  "version": "1.0.40",
-  "tag": "v1.0.40",
+  "version": "1.0.41",
+  "tag": "v1.0.41",
   "published_at": "2026-12-26",
   "repo": "https://github.com/Destroyer236/pojie52-desktop-releases",
   "notes": [
-    "修复导入 Cookie 时校验通过后重试把 wzws_* 校验 Cookie 清掉、再次命中网宿人机校验提示的问题",
-    "登录人机验证弹窗增加 9 秒无响应自动重载桥页与「重新验证」按钮；Cloudflare 加载超时时提示可改用 Cookie 导入",
-    "包含 v1.0.39 的禁用自动填充/密码保存与 v1.0.38 的 M3E 右键菜单"
+    "更新下载镜像扩充：新增 gh-proxy.org、fastgit.cc，保留 gh-proxy.com、香港节点、ghproxy.net、GitHub 直连",
+    "镜像测速改为实测下载 512KB 吞吐并按速度选最快，不再被低延迟但限速的镜像（如 ghproxy.net）误导",
+    "测速结果标签直接显示实际下载速度，自动选择当下最快的可用镜像"
   ],
   "downloads": {
-    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.40-win64-setup.exe",
+    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.41-win64-setup.exe",
     "portable": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/pojie52-desktop-upx.exe"
   },
   "files": [
     {
-      "name": "PoJie52-Desktop-1.0.40-win64-setup.exe",
+      "name": "PoJie52-Desktop-1.0.41-win64-setup.exe",
       "kind": "setup",
-      "bytes": 5267217,
-      "sha256": "F9AC8ED80F765CD565A36E4430D2A7C1D5B8E2931FB4BFB06B403318191DFE65",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.40/PoJie52-Desktop-1.0.40-win64-setup.exe"
+      "bytes": 5265607,
+      "sha256": "F38F40AA57D494BEC2F16F37809332E0F6D277F9FBB88B8FDF72497B790AD678",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.41/PoJie52-Desktop-1.0.41-win64-setup.exe"
     },
     {
       "name": "pojie52-desktop-upx.exe",
       "kind": "portable",
-      "bytes": 3201536,
-      "sha256": "FC8CA3813D5B5BF89E6CF31AF34BF5D4371D227D6F4C44CA0294EDA580735E04",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.40/pojie52-desktop-upx.exe"
+      "bytes": 3203584,
+      "sha256": "4DAD66DE4FCAC11B0D7ECF56F85D535E6804A9964D7CFF470784FA4F790D938E",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.41/pojie52-desktop-upx.exe"
     }
   ]
 }
