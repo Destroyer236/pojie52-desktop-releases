@@ -1,31 +1,31 @@
 {
   "name": "吾爱破解 · 桌面版",
-  "version": "1.0.31",
-  "tag": "v1.0.31",
+  "version": "1.0.32",
+  "tag": "v1.0.32",
   "published_at": "2026-12-26",
   "repo": "https://github.com/Destroyer236/pojie52-desktop-releases",
   "notes": [
-    "提速：默认上游请求最小间隔从 1.0 秒降到 0.35 秒",
-    "保留节流与 429 退避，改善打开速度比网页版慢的问题"
+    "新增「极省内存模式」开关（设置 → 性能）",
+    "开启前弹窗提醒「非必要情况下请不要开启」；开启后关闭首页本地缓存、瀑布流历史页缓存、后台人机预热与资料缓存，切页清理并回收工作集"
   ],
   "downloads": {
-    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.31-win64-setup.exe",
+    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.32-win64-setup.exe",
     "portable": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/pojie52-desktop-upx.exe"
   },
   "files": [
     {
-      "name": "PoJie52-Desktop-1.0.31-win64-setup.exe",
+      "name": "PoJie52-Desktop-1.0.32-win64-setup.exe",
       "kind": "setup",
-      "bytes": 5260451,
-      "sha256": "4814EDBE6E21833D24EB4EE2E810745DB3AD2C54B97AB68F749AFE0AA051D21E",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.31/PoJie52-Desktop-1.0.31-win64-setup.exe"
+      "bytes": 5261980,
+      "sha256": "9B05AA58DFA4B62AD9C960284B5FB1B48A361330C56E97E65391164F5B8EBC64",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.32/PoJie52-Desktop-1.0.32-win64-setup.exe"
     },
     {
       "name": "pojie52-desktop-upx.exe",
       "kind": "portable",
-      "bytes": 3197440,
-      "sha256": "4146A35449AC9628D482627D4E07F81FECD9F3153336C9E4FAB27F346669949D",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.31/pojie52-desktop-upx.exe"
+      "bytes": 3196928,
+      "sha256": "7F6F8FA680439423D35EF7821702B12BB729C8BD2E4761E81D889DE97BD18A8C",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.32/pojie52-desktop-upx.exe"
     }
   ]
 }
