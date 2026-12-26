@@ -1,32 +1,32 @@
 {
   "name": "吾爱破解 · 桌面版",
-  "version": "1.0.43",
-  "tag": "v1.0.43",
+  "version": "1.0.44",
+  "tag": "v1.0.44",
   "published_at": "2026-12-26",
   "repo": "https://github.com/Destroyer236/pojie52-desktop-releases",
   "notes": [
-    "修复公司/校园网关网络下首页、版块、排行全部超时：Go 后端请求新增 Windows 系统代理支持",
-    "支持 PAC 自动配置脚本、手动 HTTP 代理、ProxyOverride 绕过列表与 WinHTTP 默认代理，与浏览器走同一代理",
-    "更新检查、镜像测速与下载同样跟随 Windows 系统代理"
+    "优化「我的回复」界面：隐藏与回复无关的主题状态筛选标签",
+    "多条回复改为左侧时间线紧凑列表，并显示「本页我的回复 N 条」",
+    "卡片变高时右侧回复/查看统计固定顶部对齐，不再垂直居中悬空"
   ],
   "downloads": {
-    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.43-win64-setup.exe",
+    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.44-win64-setup.exe",
     "portable": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/pojie52-desktop-upx.exe"
   },
   "files": [
     {
-      "name": "PoJie52-Desktop-1.0.43-win64-setup.exe",
+      "name": "PoJie52-Desktop-1.0.44-win64-setup.exe",
       "kind": "setup",
-      "bytes": 5274687,
-      "sha256": "1087EC31399A2648D216373CCCE34DD07A61C63100BAE6BCCE65D6B08613DAAD",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.43/PoJie52-Desktop-1.0.43-win64-setup.exe"
+      "bytes": 5274632,
+      "sha256": "87BBC782287082906779A0ECAC634B5A97AE87018F4D41C1B6956720C059A0AF",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.44/PoJie52-Desktop-1.0.44-win64-setup.exe"
     },
     {
       "name": "pojie52-desktop-upx.exe",
       "kind": "portable",
-      "bytes": 3209728,
-      "sha256": "4861AF682940D806AA5653379DA15426F6915D995754BA7C896D8BDB466B0CE8",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.43/pojie52-desktop-upx.exe"
+      "bytes": 3341824,
+      "sha256": "8CE66E8FD1BF7C839B7CF4BEDADBE356869993D4A0C617A9EA5FB18EDF80F7EE",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.44/pojie52-desktop-upx.exe"
     }
   ]
 }
