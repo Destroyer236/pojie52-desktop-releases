@@ -1,32 +1,32 @@
 {
   "name": "吾爱破解 · 桌面版",
-  "version": "1.0.47",
-  "tag": "v1.0.47",
+  "version": "1.0.48",
+  "tag": "v1.0.48",
   "published_at": "2026-12-28",
   "repo": "https://github.com/Destroyer236/pojie52-desktop-releases",
   "notes": [
-    "消息页重做为原生 M3E 界面：私信会话列表（头像、昵称、最后一条消息、时间、条数、未读标记、私人/公共消息切换）",
-    "新增私信会话详情页：聊天气泡展示往来消息，底部输入框直接回复，支持 Ctrl+Enter 发送",
-    "修复私信会话页把「全部删除」误识别成对方用户名的问题"
+    "私信会话界面整合为独立聊天面板：渐变资料头、聊天记录区、输入区连成一体",
+    "气泡圆角、阴影与进场动效优化；自己发送的消息只保留时间，不再重复显示「我」",
+    "输入框随内容自动增高，改为胶囊式输入框 + 胶囊发送按钮"
   ],
   "downloads": {
-    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.47-win64-setup.exe",
+    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.48-win64-setup.exe",
     "portable": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/pojie52-desktop-upx.exe"
   },
   "files": [
     {
-      "name": "PoJie52-Desktop-1.0.47-win64-setup.exe",
+      "name": "PoJie52-Desktop-1.0.48-win64-setup.exe",
       "kind": "setup",
-      "bytes": 5285503,
-      "sha256": "1E26ECC8F7CB77D045F964442E0CF3D468C3B23B09C83BF292B00165AE4C70EB",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.47/PoJie52-Desktop-1.0.47-win64-setup.exe"
+      "bytes": 5288154,
+      "sha256": "23DE2E0953F141253FFC7044A745217C8BB91B2C8A0D4164DD5461A6FD36CDFF",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.48/PoJie52-Desktop-1.0.48-win64-setup.exe"
     },
     {
       "name": "pojie52-desktop-upx.exe",
       "kind": "portable",
-      "bytes": 3222016,
-      "sha256": "F2A1DD360C5120C69F2942917C7F2734971909601C4371067B5447E2A73096F6",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.47/pojie52-desktop-upx.exe"
+      "bytes": 3220480,
+      "sha256": "39124FD0587043F0923DF896106D5D86821679AF43B6152A1F6D6CF7EA36927C",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.48/pojie52-desktop-upx.exe"
     }
   ]
 }
