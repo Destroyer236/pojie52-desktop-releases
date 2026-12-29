@@ -1,31 +1,31 @@
 {
   "name": "吾爱破解 · 桌面版",
-  "version": "1.0.58",
-  "tag": "v1.0.58",
+  "version": "1.0.59",
+  "tag": "v1.0.59",
   "published_at": "2026-12-29",
   "repo": "https://github.com/Destroyer236/pojie52-desktop-releases",
   "notes": [
-    "修复导读/最新发表列表里刚发表的主题仍显示 0 回复 / 0 查看，与帖子详情页实时统计不一致的问题",
-    "对导读中查看数为 0 的新帖，用所在版块列表的实时回复/查看数回填，不再等待站点导读缓存刷新"
+    "代码还原到 v1.0.57：移除导读新帖额外补拉版块统计的逻辑",
+    "恢复更快的列表加载速度"
   ],
   "downloads": {
-    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.58-win64-setup.exe",
+    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.59-win64-setup.exe",
     "portable": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/pojie52-desktop-upx.exe"
   },
   "files": [
     {
-      "name": "PoJie52-Desktop-1.0.58-win64-setup.exe",
+      "name": "PoJie52-Desktop-1.0.59-win64-setup.exe",
       "kind": "setup",
-      "bytes": 5291334,
-      "sha256": "B9E6A04124F53B04461FCD54E022D6EF5B165FEDAE3D77CA2DE8050A3B6F7A33",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.58/PoJie52-Desktop-1.0.58-win64-setup.exe"
+      "bytes": 5289299,
+      "sha256": "647D69BB4A9B46500E9B253D6274A2F9B6161572A4A76A12286FAA2DE91CD462",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.59/PoJie52-Desktop-1.0.59-win64-setup.exe"
     },
     {
       "name": "pojie52-desktop-upx.exe",
       "kind": "portable",
-      "bytes": 3226624,
-      "sha256": "91883F9B6F94D91BD5B727EFD83A6ABFE5F08586DFFE76A64F124CCF04E95A96",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.58/pojie52-desktop-upx.exe"
+      "bytes": 3224576,
+      "sha256": "2257EDC65728C6FBFF2FD6106A716E70F011FDFBA812CF28C0CB71C402AF06BA",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.59/pojie52-desktop-upx.exe"
     }
   ]
 }
