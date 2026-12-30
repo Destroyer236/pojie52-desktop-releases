@@ -1,31 +1,31 @@
 {
   "name": "吾爱破解 · 桌面版",
-  "version": "1.0.61",
-  "tag": "v1.0.61",
+  "version": "1.0.62",
+  "tag": "v1.0.62",
   "published_at": "2026-12-30",
   "repo": "https://github.com/Destroyer236/pojie52-desktop-releases",
   "notes": [
-    "修复自定义背景模式下侧栏签到胶囊、分类/筛选胶囊、分段按钮等仍然实心的问题",
-    "网盘卡片、登录页、私信气泡、更新面板等内嵌表面统一改为半透明毛玻璃"
+    "壁纸模式全量排查剩余实心区域：接口实验室列表容器、GET/POST 方法标签、请求路径",
+    "富文本代码块/引用/表格、评分与回复控件、附件、图标底座、登录页、右键菜单、Toast 统一改为半透明毛玻璃"
   ],
   "downloads": {
-    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.61-win64-setup.exe",
+    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.62-win64-setup.exe",
     "portable": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/pojie52-desktop-upx.exe"
   },
   "files": [
     {
-      "name": "PoJie52-Desktop-1.0.61-win64-setup.exe",
+      "name": "PoJie52-Desktop-1.0.62-win64-setup.exe",
       "kind": "setup",
-      "bytes": 5314662,
-      "sha256": "5A443A891B7C7A388C04599B2945BD4FB97F611F69B1C763F4EDE96DFD1E1EEA",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.61/PoJie52-Desktop-1.0.61-win64-setup.exe"
+      "bytes": 5315968,
+      "sha256": "D5713916AC74E61F00A54DCB6D750EA625A92BC45D4CADFC5AE9E4CDDA62679C",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.62/PoJie52-Desktop-1.0.62-win64-setup.exe"
     },
     {
       "name": "pojie52-desktop-upx.exe",
       "kind": "portable",
-      "bytes": 3249152,
-      "sha256": "EBD551BC9B5F93591A6936388647839870B1CA19620C3D75A30069C3F7B18C97",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.61/pojie52-desktop-upx.exe"
+      "bytes": 3247616,
+      "sha256": "8FC9591D214F33C3FAB26CA773CCF4C0F4D1DBB14DB3BD665EA09F6856C687A9",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.62/pojie52-desktop-upx.exe"
     }
   ]
 }
