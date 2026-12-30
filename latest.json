@@ -1,30 +1,30 @@
 {
   "name": "吾爱破解 · 桌面版",
-  "version": "1.0.71",
-  "tag": "v1.0.71",
+  "version": "1.0.72",
+  "tag": "v1.0.72",
   "published_at": "2026-12-30",
   "repo": "https://github.com/Destroyer236/pojie52-desktop-releases",
   "notes": [
-    "优化液态玻璃折射性能：精简 SVG 滤镜（去掉模糊与多余噪声层、缩小滤镜区域），外层玻璃容器内的子组件不再重复折射，消除折射效果约 1 秒的延迟"
+    "修复头像悬停资料卡在液态玻璃下的可读性：改为深色不透明玻璃底并关闭折射，避免底下的帖子文字透出干扰"
   ],
   "downloads": {
-    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.71-win64-setup.exe",
+    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.72-win64-setup.exe",
     "portable": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/pojie52-desktop-upx.exe"
   },
   "files": [
     {
-      "name": "PoJie52-Desktop-1.0.71-win64-setup.exe",
+      "name": "PoJie52-Desktop-1.0.72-win64-setup.exe",
       "kind": "setup",
-      "bytes": 5319226,
-      "sha256": "B7E4215292A6647FF999DBBAB7C8EB3F51D2AC568ED99330FD98ACCC7242B74D",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.71/PoJie52-Desktop-1.0.71-win64-setup.exe"
+      "bytes": 5319061,
+      "sha256": "1066D7A977A64904114FA49197EB5D123DE0991C4F34A459AEE5460162EFAA6B",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.72/PoJie52-Desktop-1.0.72-win64-setup.exe"
     },
     {
       "name": "pojie52-desktop-upx.exe",
       "kind": "portable",
-      "bytes": 3253760,
-      "sha256": "82EC936DC506C63B6D56BC103A2B8435686D84D180063928C580B1BFB4126207",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.71/pojie52-desktop-upx.exe"
+      "bytes": 3253248,
+      "sha256": "C76FFCFEF6FA823D3D2FA216FDB3FAFEDCBF2BC95255BAF59B44051BA63D17F3",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.72/pojie52-desktop-upx.exe"
     }
   ]
 }
