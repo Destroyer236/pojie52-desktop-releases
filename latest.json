@@ -1,30 +1,31 @@
 {
   "name": "吾爱破解 · 桌面版",
-  "version": "1.0.67",
-  "tag": "v1.0.67",
+  "version": "1.0.68",
+  "tag": "v1.0.68",
   "published_at": "2026-12-30",
   "repo": "https://github.com/Destroyer236/pojie52-desktop-releases",
   "notes": [
-    "修复透明描边样式下 Toast 提示（如「已经是最新版本」）背景与文字颜色过暗导致看不清的问题，改为深色半透明底 + 浅色文字 + 细描边"
+    "透明描边样式升级为液态玻璃折射效果：通过 SVG 位移滤镜让卡片/弹层/侧栏浮空组件背景产生轻微折射",
+    "加入斜向高光渐变、内高光描边与柔和投影，保持透明的同时更有玻璃质感"
   ],
   "downloads": {
-    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.67-win64-setup.exe",
+    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.68-win64-setup.exe",
     "portable": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/pojie52-desktop-upx.exe"
   },
   "files": [
     {
-      "name": "PoJie52-Desktop-1.0.67-win64-setup.exe",
+      "name": "PoJie52-Desktop-1.0.68-win64-setup.exe",
       "kind": "setup",
-      "bytes": 5318816,
-      "sha256": "76CE73AB9012B2E78F60F9BD68399493A3B2A717B350D2C42AE4E8CD489AD762",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.67/PoJie52-Desktop-1.0.67-win64-setup.exe"
+      "bytes": 5318906,
+      "sha256": "7724A55060A94C4395A4FF766191DD994AEF6A6B6EC8BF788A5AA4C838781B59",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.68/PoJie52-Desktop-1.0.68-win64-setup.exe"
     },
     {
       "name": "pojie52-desktop-upx.exe",
       "kind": "portable",
-      "bytes": 3252224,
-      "sha256": "46B2F4D1A3D9545665247FC1C0E1E7BD6D4CEE7FB5F8651EF915DCC6B302B554",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.67/pojie52-desktop-upx.exe"
+      "bytes": 3253760,
+      "sha256": "D7DDBB656735D7EC7482C88856D9A3F616E7C33DF6DB758FAEBB5AC0F3D15124",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.68/pojie52-desktop-upx.exe"
     }
   ]
 }
