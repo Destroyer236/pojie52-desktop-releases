@@ -1,30 +1,30 @@
 {
   "name": "吾爱破解 · 桌面版",
-  "version": "1.0.70",
-  "tag": "v1.0.70",
+  "version": "1.0.71",
+  "tag": "v1.0.71",
   "published_at": "2026-12-30",
   "repo": "https://github.com/Destroyer236/pojie52-desktop-releases",
   "notes": [
-    "液态玻璃折射效果扩展到全部组件：标签、按钮、输入框、下拉菜单、分段选择、排行榜序号、悬赏元素、分页按钮、附件、富文本代码块、私信气泡与输入岛、侧栏选中项等统一加入背景折射与高光描边"
+    "优化液态玻璃折射性能：精简 SVG 滤镜（去掉模糊与多余噪声层、缩小滤镜区域），外层玻璃容器内的子组件不再重复折射，消除折射效果约 1 秒的延迟"
   ],
   "downloads": {
-    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.70-win64-setup.exe",
+    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.71-win64-setup.exe",
     "portable": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/pojie52-desktop-upx.exe"
   },
   "files": [
     {
-      "name": "PoJie52-Desktop-1.0.70-win64-setup.exe",
+      "name": "PoJie52-Desktop-1.0.71-win64-setup.exe",
       "kind": "setup",
-      "bytes": 5317696,
-      "sha256": "F1727487EA33D26C1F2B9515E6D09036422D968867A5E874C2AFB00B35361897",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.70/PoJie52-Desktop-1.0.70-win64-setup.exe"
+      "bytes": 5319226,
+      "sha256": "B7E4215292A6647FF999DBBAB7C8EB3F51D2AC568ED99330FD98ACCC7242B74D",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.71/PoJie52-Desktop-1.0.71-win64-setup.exe"
     },
     {
       "name": "pojie52-desktop-upx.exe",
       "kind": "portable",
-      "bytes": 3253248,
-      "sha256": "EC26FD9D4E273EFF690725F62D1F94A27C2143EA2A344D0A1CBF16BD6BFEE5A0",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.70/pojie52-desktop-upx.exe"
+      "bytes": 3253760,
+      "sha256": "82EC936DC506C63B6D56BC103A2B8435686D84D180063928C580B1BFB4126207",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.71/pojie52-desktop-upx.exe"
     }
   ]
 }
