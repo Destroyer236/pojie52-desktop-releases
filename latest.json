@@ -1,30 +1,30 @@
 {
   "name": "吾爱破解 · 桌面版",
-  "version": "1.0.82",
-  "tag": "v1.0.82",
+  "version": "1.0.83",
+  "tag": "v1.0.83",
   "published_at": "2026-12-31",
   "repo": "https://github.com/Destroyer236/pojie52-desktop-releases",
   "notes": [
-    "用户主页加载提速：个人资料与帖子列表并行请求；状态图标补查不再等待主题页逐帖抓取（改后台写入缓存），版块页补查等待上限缩短"
+    "用户主页加载速度优化：用户帖子接口不再同步等待状态图标补查，只应用已有缓存并后台预热；本人主页的待审核帖子与主题列表并行拉取"
   ],
   "downloads": {
-    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.82-win64-setup.exe",
+    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.83-win64-setup.exe",
     "portable": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/pojie52-desktop-upx.exe"
   },
   "files": [
     {
-      "name": "PoJie52-Desktop-1.0.82-win64-setup.exe",
+      "name": "PoJie52-Desktop-1.0.83-win64-setup.exe",
       "kind": "setup",
-      "bytes": 5327303,
-      "sha256": "5D87074DAE6C54F399BC87E66B423517024100EBC47EB6612D582FBB79D5B81D",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.82/PoJie52-Desktop-1.0.82-win64-setup.exe"
+      "bytes": 5328784,
+      "sha256": "47E2D71D204A39E7FDFC98211B72B637D72D4787B5D0473A391B164CE9273460",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.83/PoJie52-Desktop-1.0.83-win64-setup.exe"
     },
     {
       "name": "pojie52-desktop-upx.exe",
       "kind": "portable",
-      "bytes": 3261440,
-      "sha256": "85E9F63BCC3D17E0DD2442F66E5D08ED3DD9CE1F0F10B8ED7303D710F1A218BD",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.82/pojie52-desktop-upx.exe"
+      "bytes": 3261952,
+      "sha256": "2E5C84E66353FCAEBAD44DCB317C7DF08FE2B2CACF81FD5EB723804EC833FDC2",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.83/pojie52-desktop-upx.exe"
     }
   ]
 }
