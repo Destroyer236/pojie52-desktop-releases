@@ -1,30 +1,30 @@
 {
   "name": "吾爱破解 · 桌面版",
-  "version": "1.0.85",
-  "tag": "v1.0.85",
+  "version": "1.0.86",
+  "tag": "v1.0.86",
   "published_at": "2026-12-31",
   "repo": "https://github.com/Destroyer236/pojie52-desktop-releases",
   "notes": [
-    "侧边栏导航项（首页/版块/排行/消息/设置/接口）增加描边与浅色底，未选中项不再显得空荡"
+    "修复未开启自定义背景时侧边栏导航项仍显示描边的问题，描边仅在自定义背景模式下生效"
   ],
   "downloads": {
-    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.85-win64-setup.exe",
+    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.86-win64-setup.exe",
     "portable": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/pojie52-desktop-upx.exe"
   },
   "files": [
     {
-      "name": "PoJie52-Desktop-1.0.85-win64-setup.exe",
+      "name": "PoJie52-Desktop-1.0.86-win64-setup.exe",
       "kind": "setup",
-      "bytes": 5330154,
-      "sha256": "D18F59C0B092CECB2FB6D208490F707E75230CB7D013C588D94D3D769D4DA8BB",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.85/PoJie52-Desktop-1.0.85-win64-setup.exe"
+      "bytes": 5329748,
+      "sha256": "0FA3402D5B17EAF02E6F9E109366EF3C2115F709E5C6C58E65A799EB5F92C90E",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.86/PoJie52-Desktop-1.0.86-win64-setup.exe"
     },
     {
       "name": "pojie52-desktop-upx.exe",
       "kind": "portable",
-      "bytes": 3261952,
-      "sha256": "C3FA9CF7CE632DA1F7ECCA4A345D27EB16A27C8510321390F7001A020DF69F03",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.85/pojie52-desktop-upx.exe"
+      "bytes": 3262976,
+      "sha256": "56A6F7224F9FC23C7BB4A7ABF3BE6AD2B81EBDA16871E6876F438FAFEA6E5567",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.86/pojie52-desktop-upx.exe"
     }
   ]
 }
