@@ -1,32 +1,31 @@
 {
   "name": "吾爱破解 · 桌面版",
-  "version": "1.0.77",
-  "tag": "v1.0.77",
+  "version": "1.0.78",
+  "tag": "v1.0.78",
   "published_at": "2026-12-31",
   "repo": "https://github.com/Destroyer236/pojie52-desktop-releases",
   "notes": [
-    "修复更新下载失败：移除解析到回环地址的 gh-proxy.org 镜像，下载失败时自动按顺序尝试其余可用镜像",
-    "「火」图标改成一团完整的线性火焰，去掉底部多余的小火苗",
-    "我的主题/我的回复/用户空间列表补齐荐/火/称赞状态图标"
+    "「我的主题 / 我的回复 / 用户空间帖子」异步批量补查并显示荐 / 火 / 称赞状态图标（源页面没有这些图标，按主题 ID 从版块/主题页补齐）",
+    "放大状态图标并重画「火」图标：单团火焰填满图标区域，去掉底部小火苗"
   ],
   "downloads": {
-    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.77-win64-setup.exe",
+    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.78-win64-setup.exe",
     "portable": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/pojie52-desktop-upx.exe"
   },
   "files": [
     {
-      "name": "PoJie52-Desktop-1.0.77-win64-setup.exe",
+      "name": "PoJie52-Desktop-1.0.78-win64-setup.exe",
       "kind": "setup",
-      "bytes": 5321869,
-      "sha256": "3D92676E04B8C7CB84100778F56436108DE9712BDB39C7A6DA094B9089684A96",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.77/PoJie52-Desktop-1.0.77-win64-setup.exe"
+      "bytes": 5326617,
+      "sha256": "4240A7A8BCB189498ED1565B52552535CB49A1782095E8F9902C67FC33684247",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.78/PoJie52-Desktop-1.0.78-win64-setup.exe"
     },
     {
       "name": "pojie52-desktop-upx.exe",
       "kind": "portable",
-      "bytes": 3257344,
-      "sha256": "9607D10CDB96F1928C5D338CD0FB3DA22A06773B1B93498C7AD7FA796F54758B",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.77/pojie52-desktop-upx.exe"
+      "bytes": 3261440,
+      "sha256": "7DD7DA762BE47ED736E76B57FE2D7D970BE31F88A7A5DFD1853254233724AD30",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.78/pojie52-desktop-upx.exe"
     }
   ]
 }
