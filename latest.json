@@ -1,30 +1,30 @@
 {
   "name": "吾爱破解 · 桌面版",
-  "version": "1.0.75",
-  "tag": "v1.0.75",
+  "version": "1.0.76",
+  "tag": "v1.0.76",
   "published_at": "2026-12-31",
   "repo": "https://github.com/Destroyer236/pojie52-desktop-releases",
   "notes": [
-    "荐/火/称赞三个状态图标改为与界面统一的线性描边风格（黑白主题自适应），不再使用彩色填充徽章"
+    "荐/火/称赞三个状态图标补齐到「我的主题 / 我的回复 / 用户空间帖子」列表，并放大图标尺寸（18px）"
   ],
   "downloads": {
-    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.75-win64-setup.exe",
+    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.76-win64-setup.exe",
     "portable": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/pojie52-desktop-upx.exe"
   },
   "files": [
     {
-      "name": "PoJie52-Desktop-1.0.75-win64-setup.exe",
+      "name": "PoJie52-Desktop-1.0.76-win64-setup.exe",
       "kind": "setup",
-      "bytes": 5323639,
-      "sha256": "A95D4C69C8CA1656E5E898259AA3ED11D0F44A4BE7E0D41202D638DD48DFBE2A",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.75/PoJie52-Desktop-1.0.75-win64-setup.exe"
+      "bytes": 5324936,
+      "sha256": "81913FF4239FD44D81D72AD15677F807E2AB5656EDC02BF4C9605484974E23CD",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.76/PoJie52-Desktop-1.0.76-win64-setup.exe"
     },
     {
       "name": "pojie52-desktop-upx.exe",
       "kind": "portable",
-      "bytes": 3253760,
-      "sha256": "D4BA25660670231CF276BE0E4B7DD6689BA0CF15BB0FF74D024B12254292EC4B",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.75/pojie52-desktop-upx.exe"
+      "bytes": 3254272,
+      "sha256": "9BD695E4637CD07E919DFD0719D451D815BA91CD39FB56883CF4EFA9FB1BD5DC",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.76/pojie52-desktop-upx.exe"
     }
   ]
 }
