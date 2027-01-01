@@ -1,30 +1,30 @@
 {
   "name": "吾爱破解 · 桌面版",
-  "version": "1.0.87",
-  "tag": "v1.0.87",
-  "published_at": "2026-12-31",
+  "version": "1.0.88",
+  "tag": "v1.0.88",
+  "published_at": "2027-01-01",
   "repo": "https://github.com/Destroyer236/pojie52-desktop-releases",
   "notes": [
-    "修复用户/我的主题卡片右侧回复与查看数据偏上问题，普通卡片恢复垂直居中；仅含多条回复引用的卡片保持顶部对齐"
+    "导读新增「最新回复」「最新软件」「技术求助」三个站点接口视图（forum.php?mod=guide&view=new/soft/help），接口实验室同步补充参数说明"
   ],
   "downloads": {
-    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.87-win64-setup.exe",
+    "setup": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/PoJie52-Desktop-1.0.88-win64-setup.exe",
     "portable": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/latest/download/pojie52-desktop-upx.exe"
   },
   "files": [
     {
-      "name": "PoJie52-Desktop-1.0.87-win64-setup.exe",
+      "name": "PoJie52-Desktop-1.0.88-win64-setup.exe",
       "kind": "setup",
-      "bytes": 5329011,
-      "sha256": "85EC3BF154FBBB5ADCADF0B338A744A722342F18AF2F4E3EB13F7945F98E91B0",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.87/PoJie52-Desktop-1.0.87-win64-setup.exe"
+      "bytes": 5329031,
+      "sha256": "620A29559464657318F9F5BF822F48B2CF756BB2958883347504E3B6F379F955",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.88/PoJie52-Desktop-1.0.88-win64-setup.exe"
     },
     {
       "name": "pojie52-desktop-upx.exe",
       "kind": "portable",
-      "bytes": 3262464,
-      "sha256": "298D5DAF3BFDFA0808644C1343CAF941E342A44902526C4E27F08A7B410DE706",
-      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.87/pojie52-desktop-upx.exe"
+      "bytes": 3263488,
+      "sha256": "D6060093EA5C3FEC26EFCE04D105227AFF48E2A7DBB5D3084D851DD2A08C333A",
+      "url": "https://github.com/Destroyer236/pojie52-desktop-releases/releases/download/v1.0.88/pojie52-desktop-upx.exe"
     }
   ]
 }
